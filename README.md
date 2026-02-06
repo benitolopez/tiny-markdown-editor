@@ -9,7 +9,7 @@ I built this for my own blog. I wanted to write posts in markdown without the ov
 ## What it does
 
 - Disables the block editor
-- Disables the visual mode in the classic 
+- Disables the visual mode in the classic editor
 - Converts markdown to HTML when displaying content
 - Uses [Parsedown](https://github.com/erusev/parsedown) for markdown parsing
 
