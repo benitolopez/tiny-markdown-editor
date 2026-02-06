@@ -12,6 +12,7 @@ I built this for my own blog. I wanted to write posts in markdown without the ov
 - Disables the visual mode in the classic editor
 - Converts markdown to HTML when displaying content
 - Uses [Parsedown](https://github.com/erusev/parsedown) for markdown parsing
+- Disables block editor scripts and styles
 
 ## Supported markdown
 
