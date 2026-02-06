@@ -4,7 +4,7 @@ A WordPress plugin that replaces the block and classic editors with a plain text
 
 ## Why this exists
 
-I built this for my own blog. I wanted to write posts in markdown without the overhead of Gutenberg or TinyMCE. It does what I need and nothing more.
+I built this for my (upcoming) own blog. I wanted to write posts in markdown without the overhead of Gutenberg or TinyMCE. It does what I need and nothing more.
 
 ## What it does
 
